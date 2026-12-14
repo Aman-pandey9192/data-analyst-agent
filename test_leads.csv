@@ -1,0 +1,511 @@
+lead_id,lead_date,city,source,property_type,budget_lakh,status
+1,2026-06-15,Navi Mumbai,Facebook,3BHK,52,New
+2,2026-10-02,Mumbai,Walk-in,3BHK,54,Lost
+3,2026-04-20,Mumbai,Website,2BHK,147,New
+4,2026-05-04,Mumbai,Facebook,1BHK,,New
+5,2026-04-25,Mumbai,Facebook,1BHK,96,New
+6,2026-10-13,Navi Mumbai,Walk-in,2BHK,76,Lost
+7,2026-03-02,Thane,,1BHK,188,Lost
+8,2026-04-07,Thane,Website,3BHK,222,New
+9,2026-10-16,Mumbai,Referral,2BHK,214,Lost
+10,2026-08-07,Thane,Facebook,3BHK,156,Site Visit
+11,2026-06-03,Navi Mumbai,Referral,3BHK,239,Follow-up
+12,2026-02-11,Thane,Facebook,2BHK,226,Booked
+13,2026-05-28,Mumbai,Website,3BHK,147,Follow-up
+14,2026-06-25,Navi Mumbai,Facebook,2BHK,50,New
+15,2026-10-13,Thane,Walk-in,3BHK,129,Lost
+16,2026-09-12,Pune,Website,1BHK,109,Booked
+17,2026-02-03,Mumbai,Walk-in,3BHK,187,Booked
+18,2026-05-26,Pune,Walk-in,1BHK,158,Site Visit
+19,2026-03-28,Mumbai,Facebook,1BHK,95,Site Visit
+20,2026-03-08,Navi Mumbai,Facebook,2BHK,167,New
+21,2026-03-27,Pune,Facebook,3BHK,111,Follow-up
+22,2026-08-09,Thane,Facebook,2BHK,214,Booked
+23,2026-04-29,navi mumbai ,Website,1BHK,78,Follow-up
+24,2026-04-30,Mumbai,Facebook,3BHK,86,Site Visit
+25,2026-05-25,Mumbai,Referral,2BHK,176,Site Visit
+26,2026-10-17,Thane,Referral,3BHK,171,Lost
+27,2026-01-28,Pune,Facebook,2BHK,142,Booked
+28,2026-02-23,Pune,Facebook,1BHK,88,New
+29,2026-04-17,Pune,Referral,1BHK,127,Lost
+30,2026-01-27,Mumbai,Website,3BHK,78,Lost
+31,2026-02-21,thane ,Website,1BHK,93,Lost
+32,2026-07-12,Navi Mumbai,Walk-in,2BHK,194,Site Visit
+33,2026-08-31,Mumbai,Website,2BHK,159,Booked
+34,2026-09-05,Thane,Website,1BHK,66,Site Visit
+35,2026-05-16,Pune,Referral,3BHK,45,Follow-up
+36,2026-09-28,Thane,Referral,3BHK,179,New
+37,2026-09-28,Thane,Website,3BHK,106,Lost
+38,2026-07-07,Navi Mumbai,Walk-in,1BHK,176,Lost
+39,2026-09-15,Thane,Referral,3BHK,247,Follow-up
+40,2026-05-03,Pune,Referral,1BHK,172,Booked
+41,2026-07-02,Mumbai,Website,2BHK,160,Site Visit
+42,2026-04-10,Thane,Facebook,3BHK,129,Site Visit
+43,2026-02-11,Navi Mumbai,Website,1BHK,160,Follow-up
+44,2026-06-22,Navi Mumbai,Facebook,3BHK,196,New
+45,2026-09-03,Thane,Website,3BHK,70,Booked
+46,2026-04-13,Pune,Referral,2BHK,242,Site Visit
+47,2026-02-14,Pune,Facebook,2BHK,230,New
+48,2026-03-23,Navi Mumbai,Referral,1BHK,78,Lost
+49,2026-08-27,Navi Mumbai,Facebook,3BHK,129,Follow-up
+50,2026-10-08,Navi Mumbai,Website,1BHK,244,New
+51,2026-09-27,Navi Mumbai,Facebook,1BHK,94,New
+52,2026-05-09,Navi Mumbai,Walk-in,3BHK,101,Lost
+53,2026-06-16,Thane,Facebook,1BHK,55,Site Visit
+54,2026-08-23,Pune,Referral,3BHK,78,Lost
+55,2026-09-19,Mumbai,Facebook,1BHK,195,New
+56,2026-03-18,Navi Mumbai,Referral,2BHK,198,New
+57,2026-10-12,mumbai ,Walk-in,3BHK,172,Lost
+58,2026-10-12,Pune,Website,3BHK,54,Follow-up
+59,2026-04-08,Thane,,1BHK,2500,Booked
+60,2026-10-15,Mumbai,Website,2BHK,123,Lost
+61,2026-09-16,Navi Mumbai,Walk-in,2BHK,,Lost
+62,2026-09-02,Navi Mumbai,Walk-in,3BHK,91,Booked
+63,2026-03-12,Pune,Website,2BHK,153,Site Visit
+64,2026-02-07,Navi Mumbai,Facebook,1BHK,94,Site Visit
+65,2026-03-04,Navi Mumbai,Walk-in,1BHK,104,Follow-up
+66,2026-08-28,Navi Mumbai,Website,2BHK,164,Follow-up
+67,2026-04-25,Navi Mumbai,Facebook,3BHK,143,Site Visit
+68,2026-08-04,Navi Mumbai,Walk-in,2BHK,63,Site Visit
+69,2026-01-10,Thane,Facebook,2BHK,,New
+70,2026-07-16,Thane,Walk-in,3BHK,56,New
+71,2026-04-28,Mumbai,Website,2BHK,109,New
+72,2026-04-03,Thane,Referral,2BHK,213,Site Visit
+73,2026-07-27,Navi Mumbai,Facebook,3BHK,,New
+74,2026-05-23,Mumbai,Referral,2BHK,58,Site Visit
+75,2026-01-09,Mumbai,Walk-in,1BHK,195,Follow-up
+76,2026-02-04,Thane,Website,2BHK,42,Site Visit
+77,2026-10-11,Pune,Walk-in,3BHK,73,New
+78,2026-09-27,Navi Mumbai,Website,1BHK,107,New
+79,2026-04-03,Navi Mumbai,Walk-in,3BHK,118,Lost
+80,2026-04-16,Thane,,3BHK,212,Follow-up
+81,2026-05-19,Thane,Website,2BHK,49,New
+82,2026-01-10,Navi Mumbai,Facebook,1BHK,154,New
+83,2026-08-10,Pune,Facebook,3BHK,118,Follow-up
+84,2026-04-28,Thane,Referral,3BHK,226,Follow-up
+85,2026-07-27,Thane,Website,1BHK,43,New
+86,2026-05-11,Pune,Referral,1BHK,61,Booked
+87,2026-09-17,Thane,Referral,3BHK,,New
+88,2026-08-24,Navi Mumbai,Referral,2BHK,2500,New
+89,2026-05-15,Thane,Walk-in,3BHK,122,Follow-up
+90,2026-01-18,Thane,Referral,2BHK,86,New
+91,2026-06-21,Pune,Website,2BHK,111,Lost
+92,2026-04-13,Navi Mumbai,Website,1BHK,107,New
+93,2026-03-15,Pune,Website,2BHK,45,Site Visit
+94,2026-06-05,Navi Mumbai,Website,3BHK,175,Follow-up
+95,2026-07-19,Thane,Facebook,1BHK,112,Lost
+96,2026-03-16,Mumbai,Facebook,3BHK,219,Lost
+97,2026-03-13,Mumbai,Referral,1BHK,47,New
+98,2026-03-10,Thane,Website,2BHK,155,Lost
+99,2026-01-26,Mumbai,Referral,2BHK,107,New
+100,2026-08-22,Mumbai,Website,3BHK,174,New
+101,2026-08-31,thane ,Website,2BHK,100,Follow-up
+102,2026-04-29,Pune,Facebook,2BHK,59,Booked
+103,2026-05-28,Mumbai,Referral,1BHK,193,Follow-up
+104,2026-06-19,Thane,Walk-in,3BHK,185,Follow-up
+105,2026-01-07,Pune,Website,2BHK,108,New
+106,2026-04-22,pune ,,3BHK,172,Site Visit
+107,2026-08-26,Pune,Facebook,1BHK,180,Follow-up
+108,2026-06-09,Mumbai,Facebook,1BHK,114,Booked
+109,2026-02-09,Pune,Walk-in,2BHK,93,Follow-up
+110,2026-02-08,Mumbai,Referral,3BHK,174,Site Visit
+111,2026-07-04,Navi Mumbai,Walk-in,1BHK,220,Site Visit
+112,2026-04-29,Pune,Facebook,2BHK,46,Follow-up
+113,2026-01-02,Pune,Facebook,2BHK,117,Follow-up
+114,2026-08-02,Thane,Facebook,2BHK,70,Site Visit
+115,2026-01-01,Thane,Walk-in,2BHK,70,Follow-up
+116,2026-01-07,Thane,Walk-in,2BHK,56,Booked
+117,2026-07-19,Mumbai,Walk-in,2BHK,233,Site Visit
+118,2026-01-25,Thane,Website,1BHK,209,Site Visit
+119,2026-03-18,Navi Mumbai,Walk-in,2BHK,170,Site Visit
+120,2026-04-08,Thane,Facebook,1BHK,247,Booked
+121,2026-10-11,Navi Mumbai,Website,1BHK,227,Booked
+122,2026-08-19,Navi Mumbai,Walk-in,2BHK,52,Lost
+123,2026-03-07,Navi Mumbai,Facebook,2BHK,127,Site Visit
+124,2026-06-02,Thane,Walk-in,2BHK,,Follow-up
+125,2026-06-04,Pune,Facebook,1BHK,82,Follow-up
+126,2026-02-08,Navi Mumbai,Facebook,3BHK,96,Booked
+127,2026-06-20,Pune,Facebook,1BHK,180,Follow-up
+128,2026-05-05,Mumbai,Referral,2BHK,182,New
+129,2026-06-13,Navi Mumbai,Walk-in,2BHK,247,Lost
+130,2026-04-14,Mumbai,Facebook,2BHK,145,Lost
+131,2026-04-18,Pune,Walk-in,2BHK,232,New
+132,2026-09-13,Thane,Walk-in,1BHK,215,Lost
+133,2026-09-28,Navi Mumbai,Website,2BHK,103,Booked
+134,2026-07-24,Pune,Facebook,2BHK,248,New
+135,2026-03-07,Mumbai,Facebook,3BHK,235,Booked
+136,2026-09-08,Mumbai,Website,2BHK,175,Booked
+137,2026-08-18,Navi Mumbai,Website,1BHK,79,Follow-up
+138,2026-09-25,Mumbai,Facebook,1BHK,181,New
+139,2026-01-01,Navi Mumbai,Referral,3BHK,49,Site Visit
+140,2026-03-07,Thane,Facebook,3BHK,235,New
+141,2026-02-20,Mumbai,Walk-in,3BHK,189,Follow-up
+142,2026-07-18,Thane,Referral,3BHK,40,New
+143,2026-10-03,Thane,Facebook,2BHK,120,Follow-up
+144,2026-09-01,navi mumbai ,Referral,1BHK,145,Site Visit
+145,2026-01-29,Mumbai,Referral,2BHK,212,Booked
+146,2026-02-11,Thane,Referral,3BHK,148,Site Visit
+147,2026-04-27,Pune,Website,3BHK,126,Booked
+148,2026-07-05,Pune,Referral,1BHK,244,Site Visit
+149,2026-09-16,Mumbai,,2BHK,91,Site Visit
+150,2026-04-10,Navi Mumbai,Facebook,1BHK,107,Site Visit
+151,2026-02-25,Pune,Referral,1BHK,164,Booked
+152,2026-01-29,Navi Mumbai,Facebook,1BHK,94,New
+153,2026-03-14,Pune,Website,3BHK,55,Follow-up
+154,2026-07-21,Pune,Walk-in,3BHK,,New
+155,2026-03-26,Thane,Referral,1BHK,207,Lost
+156,2026-08-28,mumbai ,Walk-in,3BHK,225,Booked
+157,2026-07-11,Thane,Facebook,1BHK,67,New
+158,2026-02-10,Thane,Website,2BHK,147,New
+159,2026-10-15,navi mumbai ,Facebook,2BHK,236,Site Visit
+160,2026-08-10,Mumbai,Website,3BHK,161,Follow-up
+161,2026-07-10,Pune,Referral,2BHK,133,Booked
+162,2026-01-16,Pune,Referral,3BHK,236,Booked
+163,2026-01-21,Pune,Website,2BHK,56,New
+164,2026-05-12,Navi Mumbai,Website,3BHK,126,Site Visit
+165,2026-05-20,Thane,Website,2BHK,231,Site Visit
+166,2026-05-22,Thane,Website,3BHK,233,Lost
+167,2026-02-03,Mumbai,Referral,1BHK,161,Booked
+168,2026-07-17,Thane,Facebook,2BHK,73,Booked
+169,2026-04-04,Mumbai,Walk-in,3BHK,237,Follow-up
+170,2026-05-01,Thane,Walk-in,2BHK,132,Lost
+171,2026-02-10,Navi Mumbai,Facebook,1BHK,,Booked
+172,2026-02-03,Mumbai,Facebook,3BHK,179,Site Visit
+173,2026-03-24,Pune,Website,1BHK,107,Lost
+174,2026-02-13,Navi Mumbai,Website,2BHK,167,Booked
+175,2026-03-30,Navi Mumbai,Referral,2BHK,2500,Lost
+176,2026-05-01,Mumbai,Walk-in,2BHK,111,Lost
+177,2026-05-18,Thane,Walk-in,3BHK,106,Follow-up
+178,2026-08-13,Navi Mumbai,Referral,1BHK,100,Follow-up
+179,2026-05-25,Navi Mumbai,Walk-in,1BHK,141,Site Visit
+180,2026-05-06,Navi Mumbai,Website,3BHK,,New
+181,2026-02-22,Mumbai,Facebook,1BHK,154,Site Visit
+182,2026-01-21,Thane,Referral,1BHK,52,Follow-up
+183,2026-10-26,Navi Mumbai,Website,2BHK,171,Follow-up
+184,2026-08-18,Thane,Website,1BHK,203,Lost
+185,2026-06-29,Navi Mumbai,,2BHK,127,Follow-up
+186,2026-01-23,Navi Mumbai,Walk-in,1BHK,193,Follow-up
+187,2026-01-06,Thane,Facebook,3BHK,135,Follow-up
+188,2026-06-09,Mumbai,Referral,1BHK,243,Booked
+189,2026-10-08,Pune,Website,2BHK,65,Booked
+190,2026-10-09,Navi Mumbai,Website,3BHK,81,Booked
+191,2026-05-19,Pune,Walk-in,3BHK,118,Booked
+192,2026-01-27,Thane,Walk-in,2BHK,146,New
+193,2026-07-06,Navi Mumbai,Facebook,3BHK,143,Follow-up
+194,2026-01-04,Pune,Referral,2BHK,69,New
+195,2026-07-27,Thane,Facebook,1BHK,73,New
+196,2026-01-27,Navi Mumbai,Facebook,1BHK,186,Lost
+197,2026-07-09,Navi Mumbai,Referral,2BHK,112,Follow-up
+198,2026-09-24,Navi Mumbai,Website,1BHK,138,Booked
+199,2026-04-12,Thane,Referral,1BHK,163,Site Visit
+200,2026-01-28,Pune,Website,3BHK,198,Follow-up
+201,2026-04-24,Pune,Referral,2BHK,86,Lost
+202,2026-04-22,Mumbai,Facebook,3BHK,80,Booked
+203,2026-07-03,Mumbai,Referral,1BHK,225,Follow-up
+204,2026-01-22,Mumbai,Walk-in,1BHK,139,Lost
+205,2026-08-22,Thane,Facebook,2BHK,189,Follow-up
+206,2026-08-06,Pune,Walk-in,2BHK,168,Booked
+207,2026-04-02,Mumbai,Website,3BHK,165,Booked
+208,2026-05-01,Pune,,1BHK,247,Booked
+209,2026-07-24,Mumbai,Website,1BHK,131,Booked
+210,2026-07-07,Mumbai,Facebook,3BHK,170,New
+211,2026-01-21,Navi Mumbai,Website,3BHK,120,Lost
+212,2026-02-10,Mumbai,Facebook,3BHK,240,Follow-up
+213,2026-01-14,Mumbai,Website,1BHK,73,Booked
+214,2026-05-28,Navi Mumbai,Referral,1BHK,129,Lost
+215,2026-05-10,Navi Mumbai,Walk-in,3BHK,110,Booked
+216,2026-03-15,Thane,Facebook,1BHK,191,Site Visit
+217,2026-09-17,Navi Mumbai,Walk-in,2BHK,49,Follow-up
+218,2026-04-04,Pune,Referral,3BHK,,Site Visit
+219,2026-07-12,Navi Mumbai,Walk-in,1BHK,236,Lost
+220,2026-01-25,Thane,Facebook,3BHK,173,Lost
+221,2026-02-23,Thane,Facebook,3BHK,244,Site Visit
+222,2026-05-16,Pune,Walk-in,3BHK,77,Site Visit
+223,2026-06-19,Mumbai,Facebook,1BHK,85,Lost
+224,2026-01-25,Thane,Walk-in,2BHK,203,Lost
+225,2026-06-10,Mumbai,Website,1BHK,78,Site Visit
+226,2026-08-10,Pune,Walk-in,1BHK,73,Booked
+227,2026-04-27,Mumbai,Website,1BHK,40,Lost
+228,2026-07-01,Thane,Website,3BHK,,Lost
+229,2026-04-25,Pune,Walk-in,3BHK,74,Follow-up
+230,2026-07-07,pune ,Referral,1BHK,43,Follow-up
+231,2026-03-18,Pune,Website,1BHK,203,Follow-up
+232,2026-05-19,Pune,Walk-in,1BHK,54,Lost
+233,2026-06-29,Pune,Facebook,1BHK,82,New
+234,2026-01-23,Mumbai,Website,2BHK,87,Follow-up
+235,2026-03-23,Mumbai,Website,1BHK,196,Lost
+236,2026-04-11,Navi Mumbai,Facebook,1BHK,172,Lost
+237,2026-09-17,Pune,,3BHK,119,New
+238,2026-06-03,Mumbai,Facebook,3BHK,177,New
+239,2026-07-12,Pune,Facebook,1BHK,229,Booked
+240,2026-03-31,Navi Mumbai,Website,2BHK,99,New
+241,2026-03-05,Thane,Walk-in,3BHK,53,Site Visit
+242,2026-10-11,Pune,Walk-in,2BHK,204,Follow-up
+243,2026-02-13,Mumbai,Referral,2BHK,100,Follow-up
+244,2026-03-23,Thane,Referral,2BHK,124,Lost
+245,2026-05-03,Pune,Facebook,2BHK,175,New
+246,2026-01-14,Pune,Referral,3BHK,118,Follow-up
+247,2026-07-20,Mumbai,Referral,1BHK,48,New
+248,2026-02-27,Mumbai,Referral,2BHK,76,New
+249,2026-01-16,Mumbai,Referral,3BHK,204,New
+250,2026-02-04,mumbai ,Website,3BHK,235,Site Visit
+251,2026-04-13,Mumbai,Facebook,1BHK,103,Follow-up
+252,2026-04-15,Mumbai,Website,1BHK,247,New
+253,2026-05-28,Pune,Website,1BHK,65,Follow-up
+254,2026-05-31,Thane,Walk-in,2BHK,106,New
+255,2026-06-29,Thane,Walk-in,1BHK,223,Site Visit
+256,2026-06-14,Pune,Walk-in,3BHK,230,New
+257,2026-07-31,Mumbai,Facebook,3BHK,237,New
+258,2026-06-27,Pune,Website,3BHK,184,Follow-up
+259,2026-02-16,Thane,Referral,2BHK,40,Lost
+260,2026-04-14,Thane,Website,1BHK,129,Booked
+261,2026-02-18,Pune,Referral,2BHK,191,Site Visit
+262,2026-09-21,Thane,Referral,2BHK,248,Follow-up
+263,2026-04-29,Pune,Referral,1BHK,202,New
+264,2026-09-09,Mumbai,Walk-in,2BHK,,Booked
+265,2026-07-22,Mumbai,Facebook,3BHK,46,Site Visit
+266,2026-04-16,Thane,Walk-in,2BHK,179,Lost
+267,2026-03-29,Pune,Referral,2BHK,72,Lost
+268,2026-01-18,Thane,Walk-in,3BHK,79,Booked
+269,2026-10-11,Thane,Referral,2BHK,152,Site Visit
+270,2026-10-24,Navi Mumbai,Referral,2BHK,158,Follow-up
+271,2026-09-17,Navi Mumbai,Walk-in,2BHK,233,Lost
+272,2026-03-21,Navi Mumbai,Referral,3BHK,123,Lost
+273,2026-09-25,Thane,Referral,1BHK,123,Follow-up
+274,2026-05-13,Mumbai,Referral,3BHK,66,Follow-up
+275,2026-07-16,Navi Mumbai,Referral,2BHK,227,Site Visit
+276,2026-08-11,Thane,Referral,1BHK,203,New
+277,2026-05-24,Navi Mumbai,Facebook,2BHK,48,New
+278,2026-07-24,Pune,Referral,3BHK,201,Site Visit
+279,2026-08-26,Mumbai,Referral,2BHK,194,Booked
+280,2026-01-03,Navi Mumbai,Facebook,3BHK,186,Lost
+281,2026-08-04,Navi Mumbai,Referral,3BHK,,New
+282,2026-08-21,Pune,Walk-in,2BHK,200,New
+283,2026-08-03,Navi Mumbai,Facebook,3BHK,222,Follow-up
+284,2026-05-09,Pune,Facebook,2BHK,45,Lost
+285,2026-07-29,Navi Mumbai,Walk-in,1BHK,139,Booked
+286,2026-02-24,Mumbai,Walk-in,3BHK,95,Follow-up
+287,2026-04-13,Thane,Website,3BHK,156,Lost
+288,2026-04-15,Pune,Website,3BHK,242,Site Visit
+289,2026-09-25,Thane,Facebook,3BHK,,Follow-up
+290,2026-04-05,Pune,Website,3BHK,197,Site Visit
+291,2026-01-29,Thane,Walk-in,2BHK,142,New
+292,2026-01-07,Mumbai,Facebook,2BHK,200,Site Visit
+293,2026-10-25,Thane,Website,1BHK,117,Booked
+294,2026-09-27,Navi Mumbai,Facebook,2BHK,94,Follow-up
+295,2026-03-08,Mumbai,Referral,2BHK,204,Lost
+296,2026-04-26,Navi Mumbai,Walk-in,3BHK,203,Booked
+297,2026-08-28,Thane,Referral,2BHK,130,Follow-up
+298,2026-05-17,Pune,Walk-in,2BHK,213,Follow-up
+299,2026-09-04,Mumbai,Walk-in,2BHK,102,Site Visit
+300,2026-06-14,Pune,Facebook,2BHK,199,New
+301,2026-07-05,Navi Mumbai,Walk-in,2BHK,,New
+302,2026-10-17,Thane,Referral,3BHK,128,Lost
+303,2026-01-08,Mumbai,Referral,1BHK,207,Site Visit
+304,2026-05-09,Mumbai,Referral,1BHK,87,Booked
+305,2026-06-27,Navi Mumbai,Referral,2BHK,242,Lost
+306,2026-03-27,Mumbai,Walk-in,1BHK,166,Follow-up
+307,2026-09-29,Mumbai,,3BHK,69,Lost
+308,2026-03-02,Thane,Facebook,1BHK,75,Booked
+309,2026-09-10,Mumbai,Facebook,2BHK,76,Booked
+310,2026-05-07,Pune,Referral,3BHK,193,New
+311,2026-03-24,Thane,Facebook,3BHK,184,Booked
+312,2026-06-01,Pune,Walk-in,2BHK,147,New
+313,2026-04-03,Thane,Website,1BHK,196,New
+314,2026-06-19,Mumbai,Facebook,2BHK,233,Follow-up
+315,2026-01-18,Navi Mumbai,Facebook,3BHK,72,Site Visit
+316,2026-02-18,Thane,Walk-in,2BHK,239,Lost
+317,2026-10-11,Navi Mumbai,Walk-in,2BHK,127,Booked
+318,2026-05-09,Mumbai,Walk-in,2BHK,130,Booked
+319,2026-07-26,Thane,Walk-in,3BHK,128,Follow-up
+320,2026-09-10,Mumbai,Walk-in,1BHK,121,Site Visit
+321,2026-03-07,Mumbai,Website,2BHK,225,Lost
+322,2026-07-27,Mumbai,Facebook,2BHK,67,New
+323,2026-01-24,Navi Mumbai,Facebook,3BHK,,New
+324,2026-09-14,Pune,Referral,3BHK,212,Lost
+325,2026-02-12,Navi Mumbai,Website,3BHK,202,Booked
+326,2026-03-31,Mumbai,Referral,1BHK,147,New
+327,2026-01-07,Thane,Referral,2BHK,183,Site Visit
+328,2026-06-04,Navi Mumbai,Facebook,1BHK,121,New
+329,2026-08-09,Mumbai,Facebook,3BHK,,New
+330,2026-03-02,Pune,Facebook,2BHK,57,New
+331,2026-07-18,Navi Mumbai,Facebook,2BHK,180,New
+332,2026-02-12,Pune,Referral,1BHK,200,New
+333,2026-08-07,Mumbai,Website,3BHK,211,New
+334,2026-02-15,Navi Mumbai,Website,1BHK,160,New
+335,2026-05-22,Navi Mumbai,Facebook,3BHK,230,Follow-up
+336,2026-01-26,Thane,Referral,3BHK,234,New
+337,2026-05-31,Pune,Facebook,3BHK,105,New
+338,2026-01-17,Mumbai,Website,1BHK,206,Lost
+339,2026-02-10,Pune,Walk-in,2BHK,226,Lost
+340,2026-03-26,Pune,Website,2BHK,134,Lost
+341,2026-08-13,Pune,Referral,1BHK,244,New
+342,2026-07-05,Navi Mumbai,,2BHK,138,Booked
+343,2026-05-20,Thane,Walk-in,2BHK,55,Lost
+344,2026-06-20,Mumbai,Referral,3BHK,119,Lost
+345,2026-08-08,Navi Mumbai,Facebook,2BHK,215,Booked
+346,2026-04-30,Pune,Walk-in,3BHK,40,Site Visit
+347,2026-05-15,Thane,,1BHK,190,New
+348,2026-05-28,Navi Mumbai,Referral,2BHK,244,Lost
+349,2026-09-13,Thane,Website,3BHK,181,Booked
+350,2026-07-15,Navi Mumbai,Referral,2BHK,195,New
+351,2026-07-22,Pune,Referral,2BHK,190,New
+352,2026-07-17,Pune,Website,3BHK,246,Site Visit
+353,2026-02-02,Navi Mumbai,Facebook,3BHK,173,Site Visit
+354,2026-09-25,Thane,,3BHK,190,Follow-up
+355,2026-04-07,Navi Mumbai,Referral,1BHK,,Site Visit
+356,2026-07-05,Thane,Facebook,3BHK,78,Follow-up
+357,2026-01-23,Pune,Walk-in,1BHK,135,Booked
+358,2026-02-11,Navi Mumbai,Walk-in,3BHK,,Site Visit
+359,2026-05-24,Mumbai,Website,1BHK,92,Lost
+360,2026-09-06,navi mumbai ,Walk-in,2BHK,149,New
+361,2026-08-17,Navi Mumbai,Walk-in,1BHK,126,Follow-up
+362,2026-04-03,Pune,Website,1BHK,53,New
+363,2026-10-13,Thane,Facebook,2BHK,,Lost
+364,2026-07-23,Mumbai,Website,2BHK,121,Lost
+365,2026-04-30,Mumbai,Facebook,1BHK,154,Follow-up
+366,2026-07-09,Navi Mumbai,Referral,1BHK,49,Site Visit
+367,2026-06-30,Mumbai,Website,1BHK,106,Lost
+368,2026-09-05,Mumbai,Website,1BHK,121,New
+369,2026-04-12,Thane,Facebook,3BHK,66,Booked
+370,2026-06-15,Thane,Walk-in,2BHK,71,Site Visit
+371,2026-09-04,Pune,Referral,2BHK,101,Follow-up
+372,2026-01-07,Pune,Referral,1BHK,80,Follow-up
+373,2026-02-09,Thane,Referral,2BHK,64,Booked
+374,2026-01-12,Mumbai,Facebook,2BHK,122,Follow-up
+375,2026-09-02,Mumbai,Walk-in,1BHK,124,Follow-up
+376,2026-01-30,Navi Mumbai,Facebook,3BHK,77,Booked
+377,2026-03-18,Thane,Facebook,2BHK,103,Follow-up
+378,2026-01-14,Thane,Walk-in,2BHK,245,Follow-up
+379,2026-05-14,Pune,Website,2BHK,156,Booked
+380,2026-02-28,Navi Mumbai,Website,3BHK,241,Follow-up
+381,2026-10-14,Pune,Walk-in,1BHK,105,Follow-up
+382,2026-07-06,Pune,Walk-in,1BHK,100,New
+383,2026-07-19,Thane,Facebook,1BHK,54,Site Visit
+384,2026-03-15,Mumbai,Facebook,3BHK,127,Lost
+385,2026-03-13,Pune,Website,3BHK,113,Follow-up
+386,2026-07-04,Pune,Website,2BHK,95,Site Visit
+387,2026-10-20,Navi Mumbai,Referral,1BHK,173,Follow-up
+388,2026-03-31,Navi Mumbai,Website,1BHK,195,Booked
+389,2026-05-21,Navi Mumbai,Referral,1BHK,196,Follow-up
+390,2026-10-26,Thane,Referral,1BHK,,Lost
+391,2026-07-28,Mumbai,Walk-in,2BHK,112,Booked
+392,2026-02-16,Mumbai,Facebook,2BHK,74,Site Visit
+393,2026-05-08,Navi Mumbai,,1BHK,81,Site Visit
+394,2026-10-22,Mumbai,Walk-in,3BHK,154,Lost
+395,2026-02-06,Mumbai,Walk-in,3BHK,102,Site Visit
+396,2026-07-15,Mumbai,Walk-in,1BHK,227,Booked
+397,2026-08-17,Mumbai,Referral,1BHK,102,New
+398,2026-04-25,Navi Mumbai,Referral,1BHK,119,Site Visit
+399,2026-10-12,Mumbai,Website,1BHK,218,Follow-up
+400,2026-05-14,Mumbai,Facebook,3BHK,101,Booked
+401,2026-02-22,Thane,Website,3BHK,85,New
+402,2026-05-20,Mumbai,Facebook,2BHK,189,Lost
+403,2026-05-24,Mumbai,Website,1BHK,143,Follow-up
+404,2026-10-05,Navi Mumbai,Referral,1BHK,211,Lost
+405,2026-08-25,Pune,Referral,1BHK,202,Booked
+406,2026-08-04,Mumbai,Facebook,1BHK,238,Site Visit
+407,2026-06-23,Pune,Referral,2BHK,223,Booked
+408,2026-10-16,Thane,Facebook,3BHK,53,Site Visit
+409,2026-09-22,Navi Mumbai,Walk-in,1BHK,148,New
+410,2026-07-06,Mumbai,Referral,1BHK,123,Booked
+411,2026-04-13,Mumbai,Referral,1BHK,147,Booked
+412,2026-08-21,Mumbai,Website,1BHK,204,Lost
+413,2026-05-17,Thane,Website,3BHK,65,Site Visit
+414,2026-03-04,Mumbai,Facebook,1BHK,50,Site Visit
+415,2026-02-27,Thane,Walk-in,3BHK,82,New
+416,2026-01-31,Thane,Website,2BHK,191,Lost
+417,2026-03-17,Pune,Website,3BHK,73,Site Visit
+418,2026-07-28,Thane,Walk-in,1BHK,,New
+419,2026-10-07,Thane,Facebook,3BHK,217,Lost
+420,2026-04-24,Pune,Referral,3BHK,221,Site Visit
+421,2026-08-24,Thane,Facebook,2BHK,249,Site Visit
+422,2026-01-16,Navi Mumbai,Walk-in,1BHK,88,Lost
+423,2026-10-07,Pune,Facebook,1BHK,130,Follow-up
+424,2026-05-03,Thane,Walk-in,2BHK,109,Site Visit
+425,2026-04-21,Thane,Website,1BHK,80,Lost
+426,2026-02-04,Thane,,3BHK,55,Lost
+427,2026-07-18,Pune,Walk-in,3BHK,235,New
+428,2026-09-24,Navi Mumbai,Referral,2BHK,126,Site Visit
+429,2026-03-13,Navi Mumbai,Walk-in,3BHK,64,Booked
+430,2026-05-18,Navi Mumbai,,1BHK,41,Booked
+431,2026-10-09,Mumbai,Facebook,2BHK,186,Follow-up
+432,2026-08-02,Thane,Website,2BHK,155,Booked
+433,2026-05-28,Thane,Walk-in,2BHK,140,Lost
+434,2026-10-12,Pune,Walk-in,1BHK,241,Booked
+435,2026-07-14,Pune,Walk-in,1BHK,177,Site Visit
+436,2026-03-16,Pune,Facebook,3BHK,99,New
+437,2026-06-19,Thane,Referral,2BHK,92,Booked
+438,2026-01-06,Mumbai,Website,2BHK,184,Booked
+439,2026-06-03,Thane,Facebook,3BHK,172,Booked
+440,2026-07-19,Pune,Walk-in,1BHK,192,Site Visit
+441,2026-08-20,Mumbai,Website,3BHK,98,New
+442,2026-07-29,Thane,Facebook,3BHK,183,Lost
+443,2026-03-20,Navi Mumbai,Facebook,2BHK,142,Booked
+444,2026-06-25,Mumbai,Referral,2BHK,121,Site Visit
+445,2026-02-08,Thane,Referral,1BHK,207,Site Visit
+446,2026-06-25,Pune,Referral,3BHK,114,Lost
+447,2026-04-17,Navi Mumbai,Facebook,1BHK,55,Lost
+448,2026-02-24,Thane,Website,3BHK,145,New
+449,2026-01-02,Thane,Website,2BHK,141,New
+450,2026-01-08,Mumbai,Referral,1BHK,167,Lost
+451,2026-10-18,Thane,Referral,3BHK,90,Booked
+452,2026-03-04,Navi Mumbai,Referral,3BHK,234,Lost
+453,2026-02-24,Mumbai,Website,1BHK,,Lost
+454,2026-09-09,Pune,Facebook,1BHK,206,New
+455,2026-10-24,Thane,Referral,3BHK,100,Site Visit
+456,2026-05-22,Navi Mumbai,Website,2BHK,200,New
+457,2026-10-26,Mumbai,Walk-in,1BHK,155,Lost
+458,2026-07-17,Mumbai,Website,1BHK,141,Lost
+459,2026-01-23,pune ,Website,3BHK,101,Follow-up
+460,2026-04-25,Mumbai,Referral,3BHK,84,Site Visit
+461,2026-01-04,Pune,Walk-in,2BHK,194,Site Visit
+462,2026-09-11,Mumbai,Referral,3BHK,139,Lost
+463,2026-04-24,Pune,Walk-in,2BHK,222,Booked
+464,2026-01-12,Navi Mumbai,Website,1BHK,83,Site Visit
+465,2026-07-14,Navi Mumbai,Website,2BHK,141,Lost
+466,2026-07-05,Mumbai,Walk-in,3BHK,138,Site Visit
+467,2026-07-26,Mumbai,Website,2BHK,129,Lost
+468,2026-05-06,Pune,Referral,2BHK,112,Site Visit
+469,2026-05-02,Pune,Website,2BHK,210,New
+470,2026-06-24,Navi Mumbai,Referral,3BHK,73,New
+471,2026-04-11,Thane,Referral,3BHK,153,Booked
+472,2026-05-03,Navi Mumbai,Walk-in,2BHK,95,Booked
+473,2026-07-12,Navi Mumbai,Walk-in,2BHK,169,Follow-up
+474,2026-04-27,Pune,Referral,3BHK,106,Lost
+475,2026-08-14,Thane,Referral,2BHK,195,Lost
+476,2026-04-19,Navi Mumbai,Website,3BHK,171,New
+477,2026-10-05,Thane,Facebook,1BHK,208,Lost
+478,2026-03-16,Thane,Website,2BHK,221,New
+479,2026-04-01,Navi Mumbai,Walk-in,1BHK,209,New
+480,2026-02-04,Thane,Walk-in,1BHK,,Site Visit
+481,2026-02-15,Navi Mumbai,Walk-in,1BHK,249,Booked
+482,2026-05-25,Thane,Facebook,2BHK,,Follow-up
+483,2026-05-22,Navi Mumbai,Website,2BHK,213,Site Visit
+484,2026-07-31,Mumbai,Facebook,1BHK,142,Site Visit
+485,2026-02-20,Navi Mumbai,Walk-in,1BHK,109,Lost
+486,2026-04-23,Mumbai,Facebook,1BHK,195,Follow-up
+487,2026-08-09,Navi Mumbai,Walk-in,1BHK,137,New
+488,2026-10-10,Thane,Referral,3BHK,98,Lost
+489,2026-09-12,Thane,Facebook,3BHK,215,Lost
+490,2026-06-28,Mumbai,Website,3BHK,113,New
+491,2026-10-27,Mumbai,Referral,3BHK,68,New
+492,2026-06-13,Navi Mumbai,Walk-in,3BHK,62,Booked
+493,2026-07-21,Navi Mumbai,Walk-in,3BHK,63,Site Visit
+494,2026-08-06,Pune,Walk-in,3BHK,168,Booked
+495,2026-09-18,Mumbai,Referral,2BHK,212,Lost
+496,2026-03-07,Pune,Referral,1BHK,219,Lost
+497,2026-05-14,Navi Mumbai,Referral,3BHK,100,Lost
+498,2026-05-14,Navi Mumbai,Website,1BHK,131,Site Visit
+499,2026-07-30,Mumbai,Referral,3BHK,119,Follow-up
+500,2026-03-11,Pune,Facebook,1BHK,220,Follow-up
+228,2026-07-01,Thane,Website,3BHK,,Lost
+240,2026-03-31,Navi Mumbai,Website,2BHK,99,New
+292,2026-01-07,Mumbai,Facebook,2BHK,200,Site Visit
+186,2026-01-23,Navi Mumbai,Walk-in,1BHK,193,Follow-up
+149,2026-09-16,Mumbai,,2BHK,91,Site Visit
+87,2026-09-17,Thane,Referral,3BHK,,New
+286,2026-02-24,Mumbai,Walk-in,3BHK,95,Follow-up
+37,2026-09-28,Thane,Website,3BHK,106,Lost
+24,2026-04-30,Mumbai,Facebook,3BHK,86,Site Visit
+6,2026-10-13,Navi Mumbai,Walk-in,2BHK,76,Lost
