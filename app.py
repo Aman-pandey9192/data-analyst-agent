@@ -1,7 +1,8 @@
 import pandas as pd
 import streamlit as st
-from cleaning import cleaning_panel
 
+from dashboard import dashboard_panel
+from cleaning import cleaning_panel
 from agent import answer
 from data import profile, read_csv, to_duckdb
 
@@ -38,6 +39,7 @@ st.dataframe(profile(df), hide_index=True)
 st.subheader("Preview")
 st.dataframe(df.head(20))
 
+dashboard_panel()
 st.subheader("Chat with your data")
 
 
