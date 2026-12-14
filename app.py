@@ -5,9 +5,12 @@ from dashboard import dashboard_panel
 from cleaning import cleaning_panel
 from agent import answer
 from data import profile, read_csv, to_duckdb
+from report import report_panel
 
 st.set_page_config(page_title="AI Data Analyst", layout="wide")
 st.title("AI Data Analyst")
+st.caption("Don't upload private data. Column values and results are sent to Google Gemini.")
+
 
 file = st.file_uploader("Upload a CSV file", type="csv")
 if not file:
@@ -91,3 +94,5 @@ if question:
     item["question"] = question
     st.session_state.chat.append(item)
     show(item)
+
+report_panel()

@@ -3,3 +3,4 @@ pandas
 duckdb
 google-genai
 python-dotenv
+reportlab
