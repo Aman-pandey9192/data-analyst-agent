@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+from cleaning import cleaning_panel
 
 from agent import answer
 from data import profile, read_csv, to_duckdb
@@ -24,6 +25,7 @@ if st.session_state.get("file_id") != file.file_id:
     st.session_state.file_id = file.file_id
     st.session_state.chat = []  # new file = new chat
 
+cleaning_panel()
 df = st.session_state.df
 
 a, b, c = st.columns(3)
